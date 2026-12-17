@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+indice.json
+cola.sqlite
+.adk/

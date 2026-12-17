@@ -1,0 +1,15 @@
+# Versiones exactas revisadas el 17 de diciembre de 2026. Actualiza solo con la evaluación en verde (lección 7-2).
+google-genai==3.11.1
+google-adk[extensions]==2.17.0
+litellm==1.106.2          # fijada a propósito: las versiones 1.82.7 y 1.82.8 tuvieron código no autorizado (mar 2026)
+ollama==0.6.5
+python-dotenv==1.2.4
+pydantic==2.14.4
+mcp==2.3.0
+fastapi==0.168.3
+uvicorn==0.58.0
+opentelemetry-api==1.45.2
+opentelemetry-sdk==1.45.2
+pypdf==7.4.1
+numpy==2.5.5
+pytest==9.2.0

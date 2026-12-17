@@ -1,0 +1,18 @@
+# Lección 7-2. Cópialo a .github/workflows/agente.yml en el repositorio de tu agente.
+name: Evaluar agente
+on:
+  pull_request:
+    paths: ["agente/**", "requirements.txt", "evals/**"]
+jobs:
+  evaluar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt pip-audit
+      - run: pip-audit -r requirements.txt          # dependencias vulnerables
+      - run: pytest tests                           # herramientas, sin modelo
+      - run: adk eval agente evals/cotizaciones.evalset.json --config_file_path evals/criterios.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_CI }}   # llave propia del CI, con presupuesto

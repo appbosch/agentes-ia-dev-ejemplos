@@ -1,0 +1,16 @@
+CONDICIONES COMERCIALES 2026 - DISTRIBUIDORA INDUSTRIAL (EJEMPLO ILUSTRATIVO)
+Vigentes desde el 1 de enero de 2026.
+
+1. Precios. Los precios se toman de la lista asignada a cada cliente (A o B), en pesos mexicanos y sin IVA. Ningún vendedor ni sistema puede modificar un precio de lista sin autorización por escrito de la gerencia de ventas.
+
+2. Descuentos por volumen. Pedidos de 200 a 499 piezas de un mismo SKU tienen 3% de descuento. Pedidos de 500 piezas o más de un mismo SKU tienen 5%. Los descuentos no son acumulables y los aprueba la gerencia de ventas antes de enviar la cotización.
+
+3. Vigencia de la cotización. Toda cotización tiene vigencia de 15 días naturales a partir de su envío. Los precios de tubería pueden cambiar antes por variaciones del acero; en ese caso se avisa al cliente.
+
+4. Tiempos de entrega. El tiempo de entrega es el indicado por existencias más un día hábil de surtido. Productos sin existencia se cotizan solo con fecha confirmada por compras.
+
+5. Productos descontinuados. No se cotizan productos descontinuados. Se ofrece el sustituto que indique el área de producto.
+
+6. Montos altos. Cotizaciones con total mayor a 250,000 pesos antes de IVA requieren aprobación de la gerencia de ventas.
+
+7. Clientes nuevos. Un cliente sin RFC registrado no recibe cotización automática; se canaliza a un vendedor para su alta.

@@ -1,0 +1,18 @@
+# Lesson 7-2. Copy it to .github/workflows/agent.yml in your agent's repository.
+name: Evaluate agent
+on:
+  pull_request:
+    paths: ["agent/**", "requirements.txt", "evals/**"]
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt pip-audit
+      - run: pip-audit -r requirements.txt          # vulnerable dependencies
+      - run: pytest tests                           # tools, no model
+      - run: adk eval agent evals/quotes.evalset.json --config_file_path evals/criteria.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_CI }}   # CI's own key, with a budget

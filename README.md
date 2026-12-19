@@ -4,6 +4,8 @@ Código del curso **Desarrollo de agentes de IA para empresas** de [Bosmart Curs
 Todo el curso construye un solo agente: el agente de cotizaciones de una distribuidora industrial
 (empresa, personas y cifras ilustrativas).
 
+**English version:** the [`en/`](en/) folder has the same code with names, comments, messages and data in English, for the English edition of the course.
+
 ## Requisitos
 
 - Python 3.11 o superior

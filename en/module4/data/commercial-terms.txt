@@ -1,0 +1,16 @@
+COMMERCIAL TERMS 2026 - INDUSTRIAL DISTRIBUTOR (ILLUSTRATIVE EXAMPLE)
+In effect since January 1, 2026.
+
+1. Prices. Prices are taken from the list assigned to each customer (A or B), in Mexican pesos and before VAT. No salesperson or system may change a list price without written authorization from sales management.
+
+2. Volume discounts. Orders of 200 to 499 units of the same SKU get a 3% discount. Orders of 500 units or more of the same SKU get 5%. Discounts are not cumulative and are approved by sales management before the quote is sent.
+
+3. Quote validity. Every quote is valid for 15 calendar days from when it's sent. Pipe prices may change sooner due to steel price variations; in that case the customer is notified.
+
+4. Delivery times. The delivery time is the one indicated by stock plus one business day for picking. Products without stock are quoted only with a date confirmed by purchasing.
+
+5. Discontinued products. Discontinued products are not quoted. The substitute indicated by the product area is offered instead.
+
+6. High amounts. Quotes with a total above 250,000 pesos before VAT require approval from sales management.
+
+7. New customers. A customer without a registered RFC doesn't receive an automatic quote; they are referred to a salesperson to be set up.
